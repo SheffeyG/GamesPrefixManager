@@ -7,7 +7,6 @@ import {
     ButtonItem,
     TextField,
     DialogButton,
-    Navigation,
     showModal,
     ModalRoot,
 } from "decky-frontend-lib";
@@ -286,25 +285,13 @@ const GameManager: VFC<{ serverAPI: ServerAPI }> = ({ serverAPI }) => {
     return (
         <PanelSection title="Prefix Manager">
             <PanelSectionRow>
-                <div style={{ fontSize: "0.9em", color: "#ddd", padding: "0 10px 10px 10px", lineHeight: "1.4em" }}>
-                    <p>Use this tool to manage Game Prefixes (CompatData).</p>
-                    <ul style={{ paddingLeft: "20px", marginTop: "5px" }}>
-                        <li><strong>Refresh:</strong> Scan for all game prefixes and orphans.</li>
-                        <li><strong>Clean Orphans:</strong> Automatically find and delete prefixes for uninstalled games.</li>
-                        <li><strong>Delete Selected:</strong> Manually select and remove prefixes.</li>
-                    </ul>
-                    <p style={{ marginTop: "10px", fontStyle: "italic", fontSize: "0.8em" }}>Note: You can choose to backup prefixes before deletion.</p>
-                    <p style={{ marginTop: "10px", fontStyle: "bold", color: "red", fontSize: "0.8em" }}>Warning: I'm not responsible for any data loss. or mistakenly deleting your prefixes folders.</p>
-                </div>
-            </PanelSectionRow>
-            <PanelSectionRow>
                 <ButtonItem
                     layout="below"
                     onClick={() => {
                         showModal(<PrefixManagerModal serverAPI={serverAPI} />);
                     }}
                 >
-                    Open Prefix Manager Window
+                    Open Manager Window
                 </ButtonItem>
             </PanelSectionRow>
         </PanelSection>
